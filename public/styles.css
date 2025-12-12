@@ -1,0 +1,131 @@
+/* ================= GLOBAL BASE ================ */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+
+    background-color: #014040;   /* Calm subtle base */
+    color: #E8EFEA;              /* Soft readable text */
+}
+
+/* shared container surfaces */
+form, .class-card, .panel, .dash-box {
+    background-color: rgba(2, 115, 94, 0.20); /* transparent teal veil */
+    border-radius: 12px;
+    border: 2px solid #02735E;
+    box-shadow: 0 5px 14px rgba(0,0,0,0.45);
+}
+
+/* ===================== FORM ==================== */
+form {
+    max-width: 450px;
+    margin: 50px auto;
+    padding: 32px;
+}
+
+h2 {
+    text-align: center;
+    color: #03A678;
+    margin-bottom: 22px;
+}
+
+label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: bold;
+    color: #C9FFF3;
+}
+
+input[type="text"],
+input[type="password"],
+input[type="number"],
+select,
+textarea {
+    width: 100%;
+    padding: 11px;
+    background: rgba(2, 115, 94, 0.15);
+    border: 2px solid #02735E;
+    border-radius: 8px;
+    color: #E8EFEA;
+    font-size: 15px;
+    margin-bottom: 18px;
+    outline: none;
+    transition: border-color .26s, box-shadow .26s;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: #03A678;
+    box-shadow: 0 0 10px #03A678;
+}
+
+/* ================= BUTTONS ==================== */
+button, .btn {
+    display: inline-block;
+    padding: 12px;
+    font-size: 16px;
+    border-radius: 8px;
+    color: #FFFCEC;
+    background-color: #731702; /* The drama anchor */
+    border: none;
+    cursor: pointer;
+    transition: background-color .28s, transform .25s;
+}
+
+button:hover, .btn:hover {
+    background-color: #A92603;
+    transform: scale(1.04);
+}
+
+.btn-success {
+    background-color: #03A678;
+    color: #00231E;
+}
+
+.btn-success:hover {
+    background-color: #04C88F;
+}
+
+/* ================= CLASS GRID ================= */
+.classes-grid, .student-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px,1fr));
+    gap: 22px;
+    margin-top: 26px;
+}
+
+.class-card {
+    padding: 22px;
+    transition: transform .25s, box-shadow .25s;
+}
+
+.class-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 24px rgba(3, 166, 120, 0.45);
+}
+
+.class-card h3 {
+    margin-top: 0;
+    color: #03A678;
+    margin-bottom: 12px;
+}
+
+.class-card p {
+    color: #CFF6EB;
+    font-size: 15px;
+    margin-bottom: 14px;
+}
+
+.class-card a {
+    color: #03A678;
+    font-weight: bold;
+    text-decoration: none;
+}
+.class-card a:hover { text-decoration: underline; }
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 500px) {
+    form { margin: 25px; padding: 24px; }
+    .class-card { padding: 18px;}
+}
